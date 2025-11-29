@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Sample Area" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [100.3, 13.7],
+            [100.6, 13.7],
+            [100.6, 13.9],
+            [100.3, 13.9],
+            [100.3, 13.7]
+          ]
+        ]
+      }
+    }
+  ]
+}
+
+
